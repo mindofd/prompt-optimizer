@@ -1,0 +1,37 @@
+{
+  "classification_examples": [
+    {"input": "I love this product, it's amazing!", "output": "positive"},
+    {"input": "Terrible experience, would not recommend", "output": "negative"},
+    {"input": "It's okay, nothing special", "output": "neutral"},
+    {"input": "Best purchase I've ever made!", "output": "positive"},
+    {"input": "Complete waste of money", "output": "negative"}
+  ],
+  "summarization_examples": [
+    {
+      "input": "The quick brown fox jumps over the lazy dog. This is a classic pangram used for testing.",
+      "output": "A pangram featuring a fox and dog."
+    },
+    {
+      "input": "Machine learning is a subset of AI that allows systems to learn from data.",
+      "output": "ML enables systems to learn from data."
+    },
+    {
+      "input": "Climate change refers to long-term shifts in global temperatures and weather patterns, primarily caused by human activities.",
+      "output": "Climate change is long-term temperature shifts from human activity."
+    }
+  ],
+  "qa_examples": [
+    {
+      "input": "What is the capital of France?",
+      "output": "The capital of France is Paris."
+    },
+    {
+      "input": "How does photosynthesis work?",
+      "output": "Photosynthesis is the process by which plants convert sunlight, water, and CO2 into glucose and oxygen."
+    },
+    {
+      "input": "Who invented the telephone?",
+      "output": "Alexander Graham Bell is credited with inventing the telephone in 1876."
+    }
+  ]
+}
